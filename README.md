@@ -74,7 +74,7 @@ Building Products & Startups
 
 I'm always interested in learning, building, and connecting with other developers.
 
-* 💼 LinkedIn: [LinkedIn Profile](https://linkedin.com/in/mahanmalekidev)
+* 💼 LinkedIn: [LinkedIn Profile](https://linkedin.com/in/mhnmaleki)
 * 🌐 Portfolio: Coming soon
 * 📧 Email: mahanmalekidev@gmail.com
 
