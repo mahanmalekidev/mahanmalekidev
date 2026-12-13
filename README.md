@@ -52,28 +52,6 @@ My current focus includes:
 
 ---
 
-## 🧩 Featured Projects
-
-Here are some of the projects I'm building while improving my development skills:
-
-### 📚 Study Planning App
-
-A modern web application for organizing study schedules, tasks, and learning progress.
-
-**Tech:** React, JavaScript
-
-### 🗺️ Learning Roadmap
-
-A platform for creating and following structured programming learning paths.
-
-**Tech:** React, Firebase
-
-### 🎨 More Projects Coming Soon...
-
-I'm continuously building and experimenting with new ideas.
-
----
-
 ## 📈 My Goals
 
 ```text
